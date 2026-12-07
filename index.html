@@ -156,7 +156,24 @@
         /* holiday closure notice */
         .notice{background:var(--ink);color:#fff;text-align:center;padding:11px 16px;font-size:15px;line-height:1.45;}
         .notice b{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.05em;text-transform:uppercase;margin-right:10px;}
+        /* faq */
+        .faq{padding:64px 0 8px;}
+        .faq-grid{display:grid;grid-template-columns:1fr;gap:30px 48px;margin-top:44px;}
+        @media(min-width:860px){.faq-grid{grid-template-columns:1fr 1fr;}}
+        .faq-item h3{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:19px;letter-spacing:.02em;color:var(--ink);margin-bottom:7px;}
+        .faq-item p{font-size:16px;line-height:1.6;color:#3c4750;}
     </style>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"Do you sell slices?","acceptedAnswer":{"@type":"Answer","text":"All day, every day we're open - $5 a slice. Don't skip the garlic oil."}},
+      {"@type":"Question","name":"Do you deliver?","acceptedAnswer":{"@type":"Answer","text":"Yes - call (416) 922-9555 to order, and pay at your door by cash or card. Our driver carries a card terminal. Sorry, no Amex. There's no delivery fee - and tipping the driver is up to you, whatever you like. We'll confirm your address and the timing on the call."}},
+      {"@type":"Question","name":"Can I order ahead for pickup?","acceptedAnswer":{"@type":"Answer","text":"Yes - call ahead and we'll have it hot. Pickup orders are usually ready in about 30-40 minutes."}},
+      {"@type":"Question","name":"I called but nobody picked up - what happened?","acceptedAnswer":{"@type":"Answer","text":"Sorry about that - it means the store is really busy and we're at capacity. We can't always get to the phone during a rush. Please try again in a few minutes."}},
+      {"@type":"Question","name":"What are your hours?","acceptedAnswer":{"@type":"Answer","text":"Monday to Saturday, 11 AM - 9:30 PM (the kitchen closes at 9). Closed Sundays."}},
+      {"@type":"Question","name":"Can I get a half-and-half pizza?","acceptedAnswer":{"@type":"Answer","text":"On most pizzas, yes - just not on a Small, and not on the Special, the Giardinetto, or the Capra."}},
+      {"@type":"Question","name":"How can I pay?","acceptedAnswer":{"@type":"Answer","text":"Cash, debit, Visa, and Mastercard. Sorry - no Amex."}}
+    ]}
+    </script>
 </head>
 <body>
     <div class="notice"><b>Holiday Break</b> We&rsquo;re closed Dec 24 &ndash; Jan 25. Back in the new year &mdash; thank you!</div>
@@ -167,6 +184,7 @@
             <nav>
                 <a class="link" href="story.html">Our Story</a>
                 <a class="link" href="#menu">Menu</a>
+                <a class="link" href="#faq">FAQ</a>
                 <a class="link" href="#visit">Visit</a>
                 <a class="call-btn" href="tel:4169229555">Call (416) 922-9555</a>
             </nav>
@@ -211,6 +229,44 @@
                 <div class="menu-cat"><div class="menu-cat-head"><h3>Calzones</h3></div><div class="menu-grid"><div class="mi"><div><span class="mi-name">Calzone Margherita</span><p class="mi-desc">Fresh basil, oregano, garlic oil, tomato sauce, mozzarella.</p></div><span class="mi-price">$10</span></div><div class="mi"><div><span class="mi-name">Calzone Ai Formaggi</span><p class="mi-desc">Mozzarella, gorgonzola, goat cheese, feta.</p></div><span class="mi-price">$10</span></div><div class="mi"><div><span class="mi-name">Calzone Diavola</span><p class="mi-desc">Italian sausage, jalapeño peppers, tomato sauce, mozzarella.</p></div><span class="mi-price">$10</span></div><div class="mi"><div><span class="mi-name">Calzone Cacciatore</span><p class="mi-desc">Chicken, green peppers, onions, mushrooms, tomato sauce, mozzarella.</p></div><span class="mi-price">$10</span></div><div class="mi"><div><span class="mi-name">Calzone Primavera</span><p class="mi-desc">Green onion, black olives, anchovies, capers, artichokes, tomato sauce, mozzarella.</p></div><span class="mi-price">$10</span></div><div class="mi"><div><span class="mi-name">Calzone Pepperoni</span><p class="mi-desc">Pepperoni, tomato sauce and mozzarella.</p></div><span class="mi-price">$10</span></div></div></div>
                 <div class="menu-cat"><div class="menu-cat-head"><h3>Sandwiches</h3></div><div class="menu-grid"><div class="mi"><div><span class="mi-name">Meatball Sandwich</span><p class="mi-desc">Tomato sauce, jalapeño peppers, mozzarella.</p></div><span class="mi-price">$8.50</span></div><div class="mi"><div><span class="mi-name">Veal Sandwich</span><p class="mi-desc">Tomato sauce, jalapeño peppers, mozzarella.</p></div><span class="mi-price">$9</span></div><div class="mi"><div><span class="mi-name">Chicken Sandwich</span><p class="mi-desc">Tomato sauce, jalapeño peppers, mozzarella.</p></div><span class="mi-price">$9</span></div><div class="mi"><div><span class="mi-name">Sausage Sandwich</span><p class="mi-desc">Tomato sauce, jalapeño peppers, mozzarella.</p></div><span class="mi-price">$8.50</span></div></div></div>
                 <div class="menu-cat"><div class="menu-cat-head"><h3>Salads & Sides</h3></div><div class="menu-grid"><div class="mi"><div><span class="mi-name">Caesar Salad</span><p class="mi-desc">Romaine, parmesan, croutons, signature dressing.</p></div><span class="mi-price">$6</span></div><div class="mi"><div><span class="mi-name">Garden Salad</span><p class="mi-desc">Fresh mixed greens, seasonal vegetables.</p></div><span class="mi-price">$6</span></div><div class="mi"><div><span class="mi-name">Greek Salad</span><p class="mi-desc">Mixed greens, olives, feta, cucumber, tomato.</p></div><span class="mi-price">$6</span></div><div class="mi"><div><span class="mi-name">Creamy Garlic Dip</span><p class="mi-desc">Smooth and creamy texture with a bold garlic kick.</p></div><span class="mi-price">$1</span></div><div class="mi"><div><span class="mi-name">House Garlic Oil</span><p class="mi-desc">Famous garlic and parsley blend.</p></div><span class="mi-price">$1</span></div><div class="mi"><div><span class="mi-name">POP</span><p class="mi-desc">Pepsi, coke, sprite, iced tea and more.</p></div><span class="mi-price">$1.25</span></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="wrap"><div class="duo-rule"></div></div>
+
+    <section class="faq" id="faq">
+        <div class="wrap">
+            <h2 class="sec-title">Questions? <span class="rd">Answered.</span></h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Do you sell slices?</h3>
+                    <p>All day, every day we&rsquo;re open &mdash; $5 a slice. Don&rsquo;t skip the garlic oil.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you deliver?</h3>
+                    <p>Yes &mdash; call <a href="tel:+14169229555">(416) 922-9555</a> to order, and pay at your door by cash or card. Our driver carries a card terminal. Sorry, no Amex. There&rsquo;s <strong>no delivery fee</strong> &mdash; and tipping the driver is up to you, whatever you like. We&rsquo;ll confirm your address and the timing on the call.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I order ahead for pickup?</h3>
+                    <p>Yes &mdash; call ahead and we&rsquo;ll have it hot. Pickup orders are usually ready in about 30&ndash;40 minutes.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>I called but nobody picked up &mdash; what happened?</h3>
+                    <p>Sorry about that &mdash; it means the store is really busy and we&rsquo;re at capacity. We can&rsquo;t always get to the phone during a rush. Please try again in a few minutes.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What are your hours?</h3>
+                    <p>Monday to Saturday, 11 AM &ndash; 9:30 PM (the kitchen closes at 9). Closed Sundays.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I get a half-and-half pizza?</h3>
+                    <p>On most pizzas, yes &mdash; just not on a Small, and not on the Special, the Giardinetto, or the Capra.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How can I pay?</h3>
+                    <p>Cash, debit, Visa, and Mastercard. Sorry &mdash; no Amex.</p>
+                </div>
             </div>
         </div>
     </section>
