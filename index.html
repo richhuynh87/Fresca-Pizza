@@ -93,14 +93,10 @@
         .ch-text p{font-size:17px;line-height:1.75;color:#3c4750;max-width:480px;}
         .ch-photo img{width:100%;height:330px;object-fit:cover;border:3px solid var(--ink);border-radius:6px;box-shadow:10px 10px 0 var(--tint);}
 
-        /* oven band - the logo blue, full strength */
-        .oven{background:var(--blue);color:#fff;}
-        .oven h2{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(32px,4.4vw,50px);line-height:1.06;margin-top:6px;}
-        .oven p.lede{font-size:17.5px;line-height:1.7;color:#dcebf5;max-width:600px;margin-top:16px;}
-        .specs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;border-top:2px solid rgba(255,255,255,.4);padding-top:36px;}
-        .spec .big{font-family:'Anton',sans-serif;font-size:clamp(32px,4.2vw,48px);}
-        .spec .lbl{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#bcd6e8;margin-top:6px;}
-        @media(max-width:640px){.specs{grid-template-columns:1fr;gap:26px;}}
+        /* $5 slice band - the logo red, full strength */
+        .slice-band{background:var(--red);color:#fff;text-align:center;padding:52px 0;}
+        .slice-band .big{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(38px,6vw,58px);line-height:1.02;}
+        .slice-band p{font-size:17.5px;color:#ffd9de;margin-top:10px;}
 
         /* menu */
         .menu-cat{margin-bottom:54px;}
@@ -193,15 +189,10 @@
 
     
 
-    <section class="oven">
+    <section class="slice-band">
         <div class="wrap">
-            <h2>One oven. Every single pizza.</h2>
-            <p class="lede">Every great pizzeria is built around its oven. Ours is one deck oven in a small College Street kitchen &mdash; and every pie, calzone, and slice we serve passes through it, baked by a member of the family.</p>
-            <div class="specs">
-                <div class="spec"><div class="big">1</div><div class="lbl">Oven, no shortcuts</div></div>
-                <div class="spec"><div class="big">650&deg;</div><div class="lbl">Baking temperature</div></div>
-                <div class="spec"><div class="big">$5</div><div class="lbl">A slice, always</div></div>
-            </div>
+            <div class="big">$5 Slices</div>
+            <p>Every day. And don&rsquo;t forget the garlic oil.</p>
         </div>
     </section>
 
