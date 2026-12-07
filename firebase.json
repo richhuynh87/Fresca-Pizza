@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "site": "fresca-pizza-pasta",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "README.md"
+    ]
+  }
+}
