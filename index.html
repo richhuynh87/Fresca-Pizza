@@ -53,6 +53,7 @@
         .topbar nav{display:flex;align-items:center;gap:28px;}
         .topbar nav a.link{font-family:'Anton',sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;}
         .topbar nav a.link:hover{color:var(--red);}
+        .mobile-nav{display:none;}
         .call-btn{background:var(--red);color:#fff;text-decoration:none;font-family:'Anton',sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:13px 22px;border:2px solid var(--ink);border-radius:4px;box-shadow:3px 3px 0 var(--ink);white-space:nowrap;transition:all .15s;}
         .call-btn:hover{background:var(--red-dark);transform:translate(1px,1px);box-shadow:2px 2px 0 var(--ink);}
 
@@ -153,6 +154,8 @@
 
         @media(max-width:640px){
             .topbar nav a.link{display:none;}
+            .mobile-nav{display:flex;justify-content:space-between;border-top:1px solid #e3e8ec;padding:11px 0 12px;}
+            .mobile-nav a{font-family:'Anton',sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink);}
             .topbar img{height:40px;}
             section{padding:62px 0;}
             .hero{padding:56px 0 64px;}
@@ -192,6 +195,12 @@
                 <a class="link" href="#visit">Visit</a>
                 <a class="call-btn" href="tel:4169229555">Call (416) 922-9555</a>
             </nav>
+        </div>
+        <div class="wrap mobile-nav">
+            <a href="story.html">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#faq">FAQ</a>
+            <a href="#visit">Visit</a>
         </div>
     </header>
     <div class="duo-rule"></div>
