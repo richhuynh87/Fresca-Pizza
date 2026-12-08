@@ -76,9 +76,10 @@
         .sign-frame{background:#fff;border:3px solid var(--ink);border-radius:6px;padding:10px;box-shadow:12px 12px 0 var(--blue);}
         .sign-frame img{width:100%;height:440px;object-fit:cover;border-radius:3px;}
         @media(max-width:640px){.sign-frame img{height:300px;}}
-        .slides{position:relative;height:440px;}
+        .slides{position:relative;height:440px;background:#fff;}
         .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s ease;}
         .slides img.active{opacity:1;}
+        .slides img.fit{object-fit:contain;}
         @media(max-width:640px){.slides{height:300px;}}
 
         section{padding:88px 0;}
@@ -218,9 +219,9 @@
             <div class="sign-frame">
                 <div class="slides">
                     <img class="active" src="staff.jpg" alt="Our team at the counter, sliding a pizza into the oven" fetchpriority="high">
-                    <img src="pizza.jpg" alt="A whole pepperoni pizza, fresh out of the oven" loading="lazy">
+                    <img class="fit" src="pizza.jpg" alt="A whole pepperoni pizza, fresh out of the oven" loading="lazy">
                     <img src="Dad.JPG" alt="Our chef brushing garlic oil on a fresh pizza" loading="lazy">
-                    <img src="Spag.jpg" alt="Spaghetti with meatballs in tomato sauce, topped with parmesan" loading="lazy">
+                    <img class="fit" src="Spag.jpg" alt="Spaghetti with meatballs in tomato sauce, topped with parmesan" loading="lazy">
                 </div>
             </div>
         </div>
