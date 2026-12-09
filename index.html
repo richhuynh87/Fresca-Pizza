@@ -472,5 +472,19 @@
             }, 5000);
         })();
     </script>
-</body>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a');
+  if (!a || typeof gtag !== 'function') return;
+  var href = a.getAttribute('href') || '';
+  if (href.indexOf('tel:') === 0) {
+    gtag('event', 'call_click', { link_text: (a.textContent || '').trim() });
+  } else if (href.indexOf('https://maps.google.com') === 0) {
+    gtag('event', 'directions_click');
+  } else if (href.indexOf('https://www.instagram.com') === 0) {
+    gtag('event', 'instagram_click');
+  }
+});
+</script>
+  </body>
 </html>
