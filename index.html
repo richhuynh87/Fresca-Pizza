@@ -129,6 +129,9 @@
         @media(min-width:900px){.press-grid{grid-template-columns:repeat(3,1fr);gap:44px;}}
         .press-cell .src{font-family:'Anton',sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:12px;}
         .press-cell blockquote{font-size:23px;font-weight:700;line-height:1.35;color:var(--ink);}
+        a.press-cell{display:block;text-decoration:none;}
+        a.press-cell:hover blockquote{color:var(--blue);}
+        .press-cell .read{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);border-bottom:2px solid var(--red);padding-bottom:2px;}
         .videos{display:grid;grid-template-columns:1fr;gap:20px;margin-top:52px;}
         @media(min-width:900px){.videos{grid-template-columns:1fr 1fr;}}
         .vid{position:relative;aspect-ratio:16/9;background:#000;border:3px solid var(--ink);border-radius:6px;overflow:hidden;}
@@ -303,14 +306,16 @@
                 <h2>As Seen In</h2>
             </div>
             <div class="press-grid">
-                <div class="press-cell">
+                <a class="press-cell" href="https://www.thestar.com/life/food-and-drink/chasing-heaven-at-fresca-pizza-home-to-torontos-very-best-slice/article_59216084-87fa-11ef-aea0-cb623046ecc0.html" target="_blank" rel="noopener">
                     <div class="src">The Toronto Star</div>
                     <blockquote>&ldquo;Chasing heaven&hellip; home to Toronto&rsquo;s very best slice.&rdquo;</blockquote>
-                </div>
-                <div class="press-cell">
+                    <span class="read">Read the story &rarr;</span>
+                </a>
+                <a class="press-cell" href="https://www.theglobeandmail.com/news/toronto/meet-torontos-new-masters-of-the-pizza/article26760501/" target="_blank" rel="noopener">
                     <div class="src">The Globe and Mail</div>
                     <blockquote>&ldquo;Meet Toronto&rsquo;s new masters of the pizza.&rdquo;</blockquote>
-                </div>
+                    <span class="read">Read the story &rarr;</span>
+                </a>
                 <div class="press-cell">
                     <div class="src">Barstool Sports</div>
                     <blockquote>&ldquo;One Bite Pizza Review: A Toronto staple.&rdquo;</blockquote>
@@ -472,19 +477,5 @@
             }, 5000);
         })();
     </script>
-<script>
-document.addEventListener('click', function (e) {
-  var a = e.target.closest('a');
-  if (!a || typeof gtag !== 'function') return;
-  var href = a.getAttribute('href') || '';
-  if (href.indexOf('tel:') === 0) {
-    gtag('event', 'call_click', { link_text: (a.textContent || '').trim() });
-  } else if (href.indexOf('https://maps.google.com') === 0) {
-    gtag('event', 'directions_click');
-  } else if (href.indexOf('https://www.instagram.com') === 0) {
-    gtag('event', 'instagram_click');
-  }
-});
-</script>
-  </body>
+</body>
 </html>
